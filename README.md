@@ -37,7 +37,7 @@ Every hour the terminal rains pixel drops that fill a glass. Every 20 minutes a 
 
 You need Gentle Shell (or Pi) and a terminal that is at least 40 columns by 14 rows.
 
-**As a Pi package** (recommended). Pi packages can be installed from git; pin a tag so updates are deliberate:
+**As a Pi package** (recommended). Pi packages can be installed from git; the tag is the version, so pin it and updates stay deliberate. A GitHub Release is not needed, only the tag:
 
 ```bash
 # Gentle Shell
@@ -160,7 +160,8 @@ This extension has no network access, starts no processes, collects no telemetry
 
 - Requires Node.js 22.18 or newer (the tests use Node's built-in TypeScript support) and a Pi version with `ctx.ui.custom()` overlays and `nonCapturing` overlay options.
 - Checked on macOS with Gentle Shell 5.1: Ghostty (by hand), Terminal.app, and a clean pseudo-terminal under `xterm` (16 colours, 80×24), `xterm-256color` (100×30), `screen-256color` (120×40) and `NO_COLOR`. The overlay appears at exactly 40×14, and at 39×13 it falls back to the one-line notice. Typing while a reminder plays still reaches the editor.
-- **Not verified yet:** Linux, Windows and other terminals. Reports are welcome (please say which terminal you use).
+- Checked on **Windows** by the author, from both Windows PowerShell 5 and PowerShell 7: `gentle-shell install git:github.com/mariesqu/gentle-wellbeing@v0.1.0` installs and both reminders play.
+- **Not verified yet:** Linux and other terminals. Reports are welcome (please say which terminal you use).
 - The scene uses Unicode block and box-drawing characters and a 256-colour blue for the water.
 
 ## Troubleshooting
