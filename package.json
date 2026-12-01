@@ -1,0 +1,28 @@
+{
+	"name": "gentle-wellbeing",
+	"version": "0.1.0",
+	"description": "Water and stand-up reminders for Gentle Shell (Pi): a full-terminal animation that never steals your keystrokes.",
+	"license": "MIT",
+	"type": "module",
+	"author": "Mario Esquivel <https://github.com/mariesqu>",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/mariesqu/gentle-wellbeing.git"
+	},
+	"homepage": "https://github.com/mariesqu/gentle-wellbeing#readme",
+	"bugs": "https://github.com/mariesqu/gentle-wellbeing/issues",
+	"keywords": ["pi-package", "pi", "gentle-shell", "pi-extension", "wellbeing", "reminder", "terminal"],
+	"engines": {
+		"node": ">=22.18"
+	},
+	"files": ["extensions", "README.md", "LICENSE", "CHANGELOG.md"],
+	"scripts": {
+		"test": "node --test tests/core.test.ts"
+	},
+	"pi": {
+		"extensions": ["./extensions/wellbeing/index.ts"]
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*"
+	}
+}

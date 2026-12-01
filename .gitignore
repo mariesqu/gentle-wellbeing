@@ -1,0 +1,11 @@
+node_modules/
+*.tgz
+*.log
+.DS_Store
+.idea/
+.vscode/
+# Never commit secrets or local settings
+.env*
+*.pem
+*.key
+wellbeing-reminders.json
