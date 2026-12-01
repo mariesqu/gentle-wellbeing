@@ -10,20 +10,15 @@ Every hour the terminal rains pixel drops that fill a glass. Every 20 minutes a 
 
 > **Independent community extension.** Not affiliated with, endorsed by or maintained by Gentleman Programming or the Gentle Shell maintainers. "Gentle Shell" is named only to say what this extension is compatible with. See [Credits](#credits-and-licence).
 
-```
-╭──────────────────────────────────────────────────╮     (full terminal width and height)
-│                                                  │
-│            o                      o              │     ← drops fall, splash and ripple
-│                      │       │                   │
-│                      │▒▒▒▒▒▒▒│                   │     ← the glass fills drop by drop
-│                      │███████│                   │
-│                       ▀▀▀▀▀▀▀                    │
-│                Time for some water               │
-│        A glass now, and another in 1 hour.       │
-╰──────────────────────────────────────────────────╯
-```
+<table>
+<tr><th>Water, every hour</th><th>Stand up, every 20 minutes</th></tr>
+<tr>
+<td><img src="assets/water.gif" width="450" alt="Pixel drops fall, splash and fill a glass"></td>
+<td><img src="assets/stand.gif" width="450" alt="A figure gets up from its desk and stretches"></td>
+</tr>
+</table>
 
-> TODO before publishing: replace this sketch with a real recording or screenshot.
+*Recorded from a real Gentle Shell session in a clean 100×30 terminal. Both reminders fill the whole terminal.*
 
 ## Contents
 
@@ -164,7 +159,8 @@ This extension has no network access, starts no processes, collects no telemetry
 ## Compatibility
 
 - Requires Node.js 22.18 or newer (the tests use Node's built-in TypeScript support) and a Pi version with `ctx.ui.custom()` overlays and `nonCapturing` overlay options.
-- Developed and tried by hand on macOS in the Ghostty terminal with Gentle Shell 5.1. Other terminals and Linux/Windows have **not** been verified yet; reports are welcome (please say which terminal you use).
+- Checked on macOS with Gentle Shell 5.1: Ghostty (by hand), Terminal.app, and a clean pseudo-terminal under `xterm` (16 colours, 80×24), `xterm-256color` (100×30), `screen-256color` (120×40) and `NO_COLOR`. The overlay appears at exactly 40×14, and at 39×13 it falls back to the one-line notice. Typing while a reminder plays still reaches the editor.
+- **Not verified yet:** Linux, Windows and other terminals. Reports are welcome (please say which terminal you use).
 - The scene uses Unicode block and box-drawing characters and a 256-colour blue for the water.
 
 ## Troubleshooting
