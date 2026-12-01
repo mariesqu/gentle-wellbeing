@@ -1,0 +1,11 @@
+name: Feature request
+description: An idea for a new reminder, option or animation
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and why?
+      description: Describe the problem first; a sketch of the animation is welcome.
+    validations:
+      required: true

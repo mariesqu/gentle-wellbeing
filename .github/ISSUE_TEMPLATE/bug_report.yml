@@ -1,0 +1,28 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Search existing issues first, and remove any private data from what you paste.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The tag you installed, or `git rev-parse --short HEAD`.
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Terminal, OS and Gentle Shell version
+      placeholder: Ghostty 1.x, macOS 15, gentle-shell 5.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Include the output of `/wellbeing` and the steps to reproduce.
+    validations:
+      required: true
